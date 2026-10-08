@@ -58,13 +58,19 @@ mX.Y-info.md
 
 مرحله ۶ — بررسی توسط AIهای مختلف
 
-فایل ZIP و Snapshot به AIهای مختلف داده می‌شود:
+فایل ZIP و Snapshot برای بررسی مستقل به AIهای مختلف داده می‌شود. نقش‌ها:
 
-· DeepSeek (معمار اصلی پروژه)
-· ChatGPT (بررسی فنی)
-· Claude (بررسی امنیت)
-· Gemini (تست و QA)
-· Grok (ایده‌های جدید)
+- ChatGPT — Architecture review / Technical consistency review
+- Claude — Security and architecture review
+- Gemini — Alternative technical review / QA perspective
+- DeepSeek — Independent technical review / Documentation review
+- Other AI systems — Optional independent review
+
+**AI reviewers provide advisory feedback only.**
+
+No AI model is independently authorized to modify project architecture, requirements, scope, or milestone status.
+
+Final decisions must be explicitly approved and recorded in the project's official decision records.
 
 مرحله ۷ — دریافت بازخورد
 
